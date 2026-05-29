@@ -6,6 +6,8 @@ import { headers } from 'next/headers';
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+export const dynamic = 'force-dynamic';
+
 export async function POST(req) {
   try {
     const clientIp = headers().get('x-forwarded-for')?.split(',')[0] || '127.0.0.1';
